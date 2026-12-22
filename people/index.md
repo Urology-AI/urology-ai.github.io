@@ -3,7 +3,6 @@ layout: default
 ---
 
 ## Current Lab Members
-* Goutam Chakraborty, PhD
 * Yashaswini Agarwal, MS
 * Neelanchal Gahalot, MS
 * Aditya Dixit, MS
@@ -31,6 +30,7 @@ layout: default
 * G. Kenneth Haines III, MD — Director, General Surgical Pathology
 * Boris Reva, PhD — Professor
 * Navneet Dogra, PhD — Assistant Professor
+* Goutam Chakraborty, PhD
 * Paolo Boffetta, MD
 * Atsushi Takenaka, MD PhD
 * Rajiv Yadav, MD
@@ -39,6 +39,7 @@ layout: default
 
 * Dara Lundon, MD PhD MBA — Director of Clinical Trials
 * Monali Fatterpekar, PhD — Clinical Research Program Director, Urology
+* Cristina Pasat-Karasik, RN
 * Erena Pradhan, MD
 * Neeraja Tillu, MD
 * Coskun Kacagan, MD
@@ -71,7 +72,6 @@ layout: default
 * Thomas Bessede, MD
 * Swati Bhardwaj
 * Lily Davenport, RN
-* Cristina Pasat-Karasik, RN
 * Henry Jodka
 * Daniel Ajabshir
 * Chahat Arora
