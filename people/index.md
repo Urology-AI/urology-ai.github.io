@@ -8,6 +8,7 @@ layout: default
 * Aditya Dixit, MS
 * Vitor Nogoceke Sifuentes, MD MSc
 * Venkata Sai Rathhan Pemma, MBBS MPH
+* Shreshth Shukla, MBA
 
 ## Principal Investigator
 
@@ -75,4 +76,3 @@ layout: default
 * Henry Jodka
 * Daniel Ajabshir
 * Chahat Arora
-* Shreshth Shukla, MBA
