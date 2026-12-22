@@ -39,7 +39,6 @@ layout: default
 
 * Dara Lundon, MD PhD MBA — Director of Clinical Trials
 * Monali Fatterpekar, PhD — Clinical Research Program Director, Urology
-* Cristina Pasat-Karasik, RN
 * Erena Pradhan, MD
 * Neeraja Tillu, MD
 * Coskun Kacagan, MD
@@ -59,6 +58,7 @@ layout: default
 * Raghav Gupta, MD
 * Adriana Pedraza, MD
 * Reza Roshandel, MD
+* Cristina Pasat-Karasik, RN
 
 ## Research Contributors
 
