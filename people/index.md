@@ -3,6 +3,7 @@ layout: default
 ---
 
 ## Current Lab Members
+* Goutam Chakraborty, PhD
 * Yashaswini Agarwal, MS
 * Neelanchal Gahalot, MS
 * Aditya Dixit, MS
@@ -66,7 +67,6 @@ layout: default
 * Kamal Bhatt
 * Rachel Weil
 * Ina Pavlova, PhD
-* Goutam Chakraborty, PhD
 * Juan Arriaga, PhD
 * Thomas Bessede, MD
 * Swati Bhardwaj
