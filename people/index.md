@@ -30,6 +30,8 @@ layout: default
 * G. Kenneth Haines III, MD — Director, General Surgical Pathology
 * Boris Reva, PhD — Professor
 * Navneet Dogra, PhD — Assistant Professor
+* Dara Lundon, MD PhD MBA — Director of Clinical Trials
+* Monali Fatterpekar, PhD — Clinical Research Program Director, Urology
 * Goutam Chakraborty, PhD
 * Paolo Boffetta, MD
 * Atsushi Takenaka, MD PhD
@@ -37,8 +39,6 @@ layout: default
 
 ## Clinical Research Team
 
-* Dara Lundon, MD PhD MBA — Director of Clinical Trials
-* Monali Fatterpekar, PhD — Clinical Research Program Director, Urology
 * Erena Pradhan, MD
 * Neeraja Tillu, MD
 * Coskun Kacagan, MD
