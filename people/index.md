@@ -41,7 +41,7 @@ layout: default
 * Erena Pradhan, MD
 * Neeraja Tillu, MD
 * Coskun Kacagan, MD
-* Gurpremjit Singh
+* Gurpremjit Singh, MD
 * Anna Lantz, MD PhD
 * Alberto Martini, MD
 * Vinayak Wagaskar, MD
