@@ -9,6 +9,7 @@ Selected papers from the lab and its collaborators, newest first within each are
 
 ## Surgery and functional recovery
 
+* Agarwal Y, Kolanukuduru KP, Ajabshir D, … **Tewari A**. Erectile function outcomes after robotic-assisted simple prostatectomy. *World J Urol*. 2026. [doi](https://doi.org/10.1007/s00345-026-06949-2) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43123172/)
 * Pedraza AM, Fatterpekar M, Joshi H, … **Tewari AK**. Saline-assisted Fascial Exposure Microultrasound-guided Nerve Preservation During Robotic Prostatectomy: Interim Analysis of a Randomized Controlled Trial. *Eur Urol Oncol*. 2026. [doi](https://doi.org/10.1016/j.euo.2026.07.015) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42570880/)
 * Eraky A, Mehrazin R, Tillu N, … **Tewari AK**, Wiklund P. The Hood Technique for Robot-Assisted Radical Cystoprostatectomy with Intracorporeal Neobladder. *J Endourol*. 2026. [doi](https://doi.org/10.1177/08927790261472741) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42548150/)
 * Mandel A, Parekh S, Choudhary M, … **Tewari A**. Analysis of the Current Surgical Anatomical Knowledge of Radical Prostatectomy: An Updated Review. *Eur Urol*. 2026. [doi](https://doi.org/10.1016/j.eururo.2025.06.002) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40544124/)
