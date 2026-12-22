@@ -18,6 +18,15 @@ Our work spans two areas of AI in prostate cancer care:
 
 **Surgical AI** — Computer vision and video understanding applied to robotic prostatectomy footage, including annotation platforms, phase recognition, and vision-language models for intraoperative analysis.
 
+## Recent highlights
+
+* **A shorter MRI for diagnosing prostate cancer.** The 22-center PRIME trial, which included Mount Sinai investigators, found that MRI without contrast was noninferior to the full scan for detecting clinically significant cancer. [*JAMA*, 2025](https://doi.org/10.1001/jama.2025.13722)
+* **Ultrasound-guided nerve sparing.** In an interim analysis of our randomized SAFE trial, erectile function recovery at 6 months was not significantly different from standard robotic surgery. Exploratory results suggested earlier recovery with SAFE. [*European Urology Oncology*, 2026](https://doi.org/10.1016/j.euo.2026.07.015)
+* **Priming the immune system before surgery.** In a 12-patient phase 1 trial, poly-ICLC injected into the tumor and muscle before prostatectomy caused no dose-limiting toxicity and increased immune cells in the tumor. [*Med*, 2025](https://doi.org/10.1016/j.medj.2025.100879)
+* **Testing AI triage advice.** A structured evaluation of ChatGPT Health's triage recommendations, with collaborators across Mount Sinai. [*Nature Medicine*, 2026](https://doi.org/10.1038/s41591-026-04297-7)
+
+[All publications →]({{ "/publications/" | relative_url }})
+
 ## How do we do it?
 
 The lab is organized into three layers that work together:
