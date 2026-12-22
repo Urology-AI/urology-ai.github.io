@@ -36,7 +36,7 @@ An electronic decision-support tool built around PSA and clinical risk factors. 
 
 The biopsy stage of the Prostate Cancer Risk Assessment, after the PSA and MRI stages in ePSA. For a man whose PSA was raised and who has had an MRI, e-Biopsy estimates the chance of a prostate cancer that needs treatment and helps him prepare for the biopsy conversation with his urologist. Three inputs (PSA, PI-RADS, and optionally prostate volume), a plain-language patient view, and a clinician view that follows one patient from prediction to the actual biopsy result.
 
-*Created by* **Aditya Dixit**, **Yashaswini Agarwal Gahalot**, and **Neelanchal Gahalot**
+*Created by* **Aditya Dixit**, **Yashaswini Agarwal**, and **Neelanchal Gahalot**
 
 [Launch e-Biopsy (Mount Sinai) →](https://biopsy.urology.edu.eu.org/) *(Mount Sinai sign-in)* · [See how it works →]({{ "/projects/e-biopsy/" | relative_url }})
 
