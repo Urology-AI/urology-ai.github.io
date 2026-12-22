@@ -3,14 +3,15 @@ layout: default
 ---
 
 ## Current Lab Members
-* Yashaswini Agarwal
-* Daniel Ajabshir
-* Neelanchal Gahalot
-* Aditya Dixit
+* Yashaswini Agarwal, MS
+* Neelanchal Gahalot, MS
+* Aditya Dixit, MS
+* Vitor Nogoceke Sifuentes, MD MSc
+* Venkata Sai Rathhan Pemma, MBBS MPH
 
 ## Principal Investigator
 
-* **Ash Tewari, MBBS, MCH, FRCS (HON.)** — Professor and System Chair, The Milton and Carroll Petrie Department of Urology, Icahn School of Medicine at Mount Sinai
+* **Ash Tewari, MBBS, MCh, FRCS (Hon.)** — Professor and System Chair, The Milton and Carroll Petrie Department of Urology, Icahn School of Medicine at Mount Sinai
 
 ## Faculty & Collaborators
 
@@ -23,16 +24,24 @@ layout: default
 * Peter Wiklund, MD — Professor
 * Carlos Cordon-Cardo, MD PhD — Professor and Chair, Pathology
 * William Oh, MD — Professor and Deputy Director, Tisch Cancer Institute
-* Avi Maayan, PhD
+* Avi Ma'ayan, PhD
 * Nihal E. Mohamed, PhD — Associate Professor
 * Mani Menon, MD — Professor
 * G. Kenneth Haines III, MD — Director, General Surgical Pathology
 * Boris Reva, PhD — Professor
 * Navneet Dogra, PhD — Assistant Professor
+* Paolo Boffetta, MD
+* Atsushi Takenaka, MD PhD
+* Rajiv Yadav, MD
 
 ## Clinical Research Team
 
 * Dara Lundon, MD PhD MBA — Director of Clinical Trials
+* Monali Fatterpekar, PhD — Clinical Research Program Director, Urology
+* Erena Pradhan, MD
+* Neeraja Tillu, MD
+* Coskun Kacagan, MD
+* Gurpremjit Singh
 * Anna Lantz, MD PhD
 * Alberto Martini, MD
 * Vinayak Wagaskar, MD
@@ -44,7 +53,7 @@ layout: default
 * Sara Lewis, MD
 * Asher Mandel, MD
 * Hannah Sur, MD
-* Zahalka, MD PhD
+* Ali Zahalka, MD PhD
 * Raghav Gupta, MD
 * Adriana Pedraza, MD
 * Reza Roshandel, MD
@@ -53,14 +62,17 @@ layout: default
 
 * Cynthia J. Knauer, RN MS AOCS
 * Parita Ratnani, MPH BDS
-* Sobotka Stanislaw, PhD
+* Stanisław Sobotka, PhD
 * Kamal Bhatt
 * Rachel Weil
 * Ina Pavlova, PhD
 * Goutam Chakraborty, PhD
 * Juan Arriaga, PhD
-* Thomas Bessede
+* Thomas Bessede, MD
 * Swati Bhardwaj
 * Lily Davenport, RN
 * Cristina Pasat-Karasik, RN
 * Henry Jodka
+* Daniel Ajabshir
+* Chahat Arora
+* Shreshth Shukla, MBA
