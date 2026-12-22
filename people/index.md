@@ -58,7 +58,6 @@ layout: default
 * Raghav Gupta, MD
 * Adriana Pedraza, MD
 * Reza Roshandel, MD
-* Cristina Pasat-Karasik, RN
 
 ## Research Contributors
 
@@ -72,6 +71,7 @@ layout: default
 * Thomas Bessede, MD
 * Swati Bhardwaj
 * Lily Davenport, RN
+* Cristina Pasat-Karasik, RN
 * Henry Jodka
 * Daniel Ajabshir
 * Chahat Arora
